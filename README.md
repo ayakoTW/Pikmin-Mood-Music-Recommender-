@@ -1,4 +1,4 @@
-# 🌱 Pikmin Mood Music Recommender
+# 🌱 AI-Powered Pikmin Mood Music Recommender
 
 An AI-powered music recommendation app that maps user emotions to Pikmin characters and suggests matching music.
 
