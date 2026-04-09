@@ -77,4 +77,4 @@ This project explores how AI can enhance emotional experiences through music, co
 
 ## 🙌 Author
 
-Your Name
+HUANG POLING
